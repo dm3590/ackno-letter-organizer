@@ -48,7 +48,7 @@ def upload_file():
         reader = PdfReader(input_pdf_path)
 
         # Known authors in the desired order
-        authors_order = ["Catherine", "Debra", "Michele", "Molly", "Thomas", "William"]
+        authors_order = ["Catherine", "Debra", "Michele", "Molly", "Kevin", "Thomas"]
 
         # Map each author to its index for sorting
         author_index = {name: i for i, name in enumerate(authors_order)}
@@ -111,7 +111,7 @@ def upload_file():
             "Michele",
             "Molly",
             "Thomas",
-            "William",
+            "Kevin",
             "Unknown"
         ]        
 
